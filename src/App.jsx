@@ -33,6 +33,33 @@ function App() {
         >
           <PaymentForm />
         </SpotlightCard>
+
+        <footer className="w-full pt-1 text-center text-xs text-[#AAA69F]">
+          <nav
+            aria-label="Legal"
+            className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2"
+          >
+            <a
+              href="https://razorpay.com/privacy/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-sm underline-offset-4 transition-colors hover:text-[#D97745] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D97745]"
+            >
+              Privacy Policy
+            </a>
+            <span className="text-[#41413B]" aria-hidden="true">
+              •
+            </span>
+            <a
+              href="https://razorpay.com/terms/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-sm underline-offset-4 transition-colors hover:text-[#D97745] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D97745]"
+            >
+              Terms &amp; Conditions
+            </a>
+          </nav>
+        </footer>
       </div>
     </main>
   );
